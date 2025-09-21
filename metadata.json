@@ -1,0 +1,5 @@
+{
+  "name": "Daily Briefing AI",
+  "description": "Get a personalized daily news summary on your favorite topics, complete with sources and satirical tweets, all powered by Gemini AI. Enter your interests to receive a concise, up-to-date report from multiple sources.",
+  "requestFramePermissions": []
+}
